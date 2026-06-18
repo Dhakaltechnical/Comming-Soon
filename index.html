@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coming Soon</title>
+    <title>Abisekh Dhakal</title>
 
     <style>
         * {
@@ -58,8 +59,13 @@
         }
 
         @keyframes floatGlow {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(50px, 40px) scale(1.2); }
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            100% {
+                transform: translate(50px, 40px) scale(1.2);
+            }
         }
 
         .container {
@@ -95,17 +101,41 @@
             opacity: 0;
         }
 
-        .pulse-ring:nth-child(2) { animation-delay: 0.6s; }
-        .pulse-ring:nth-child(3) { animation-delay: 1.2s; }
+        .pulse-ring:nth-child(2) {
+            animation-delay: 0.6s;
+        }
+
+        .pulse-ring:nth-child(3) {
+            animation-delay: 1.2s;
+        }
 
         @keyframes rocketLaunch {
-            0%, 100% { transform: translateY(0) rotate(0deg); }
-            50% { transform: translateY(-15px) rotate(3deg); }
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-15px) rotate(3deg);
+            }
         }
 
         @keyframes ringExpand {
-            0% { width: 40px; height: 40px; opacity: 1; transform: translateY(20px); }
-            100% { width: 140px; height: 140px; opacity: 0; transform: translateY(40px); filter: blur(4px); }
+            0% {
+                width: 40px;
+                height: 40px;
+                opacity: 1;
+                transform: translateY(20px);
+            }
+
+            100% {
+                width: 140px;
+                height: 140px;
+                opacity: 0;
+                transform: translateY(40px);
+                filter: blur(4px);
+            }
         }
 
         h1 {
@@ -156,8 +186,35 @@
         }
 
         @keyframes pulseDot {
-            0%, 100% { transform: scale(1); opacity: 1; }
-            50% { transform: scale(1.4); opacity: 0.5; }
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            50% {
+                transform: scale(1.4);
+                opacity: 0.5;
+            }
+        }
+
+        .cv-button {
+            display: inline-block;
+            margin: 20px 0;
+            padding: 12px 30px;
+            background: #ffffff;
+            color: #111;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .cv-button:hover {
+            background: #111;
+            color: #fff;
+            transform: translateY(-3px);
         }
 
         .footer {
@@ -171,12 +228,14 @@
             h1 {
                 font-size: 2.5rem;
             }
+
             p {
                 font-size: 1.1rem;
             }
         }
     </style>
 </head>
+
 <body>
 
     <div class="container">
@@ -187,12 +246,15 @@
             <div class="logo">🚀</div>
         </div>
 
-        <h1>Website Coming Soon</h1>
+        <h1>Hello, I am Abisekh Dhakal</h1>
 
         <p>
-            We're working hard to launch something amazing. 
-            Stay tuned for updates!
+            Welcome! Our platform is now live and available for everyone
         </p>
+
+        <a href="resume.pdf" class="cv-button" target="_blank">
+            View CV
+        </a>
 
         <div class="footer">
             © 2026 Abisekh Dhakal. All Rights Reserved.
@@ -200,4 +262,5 @@
     </div>
 
 </body>
+
 </html>
